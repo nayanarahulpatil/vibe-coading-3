@@ -1,0 +1,54 @@
+{
+  "validSubmissions": [
+    {
+      "amount": "150.00",
+      "category": "Travel",
+      "date": "2026-06-14"
+    },
+    {
+      "amount": "45.75",
+      "category": "Food",
+      "date": "2026-06-13"
+    }
+  ],
+  "invalidSubmissions": {
+    "emptyAmount": {
+      "amount": "",
+      "category": "Food",
+      "date": "2026-06-14"
+    },
+    "negativeAmount": {
+      "amount": "-15.50",
+      "category": "Utilities",
+      "date": "2026-06-14"
+    },
+    "nonNumericAmount": {
+      "amount": "abc",
+      "category": "Entertainment",
+      "date": "2026-06-14"
+    },
+    "noCategory": {
+      "amount": "100.00",
+      "category": "",
+      "date": "2026-06-14"
+    },
+    "invalidDate": {
+      "amount": "100.00",
+      "category": "Other",
+      "date": "2026-13-45"
+    }
+  },
+  "roundingInputs": [
+    {
+      "input": "100.555",
+      "expected": 100.56
+    },
+    {
+      "input": "45.123",
+      "expected": 45.12
+    }
+  ],
+  "securityInputs": {
+    "xssCategory": "<script>alert('XSS')</script>"
+  }
+}

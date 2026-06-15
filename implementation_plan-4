@@ -1,0 +1,32 @@
+# Implementation Plan - Feature F-04: Monthly Summary View
+
+Implement the `MonthlySummary` React UI component, calculate aggregated category expenses grouped strictly by month, and integrate it reactively into `App.tsx`.
+
+## User Review Required
+
+> [!IMPORTANT]
+> The summary will default to the current calendar month. It will group expenses strictly by `YYYY-MM` substrings of dates, calculate totals with precise floating-point rounding, and display a grand total row.
+
+## Open Questions
+
+None.
+
+## Proposed Changes
+
+### Component: Monthly Summary UI
+
+#### [NEW] [MonthlySummary.tsx](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/features/expenses/components/MonthlySummary.tsx)
+Controlled React component that computes categories aggregation for the selected month, lists unique months with data in newest-first order, and renders an empty state or the summary table with footer totals.
+
+#### [MODIFY] [App.tsx](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/App.tsx)
+Import `MonthlySummary` and mount it within the dashboard layout next to `ExpenseList`. Pass the expenses state down.
+
+---
+
+## Verification Plan
+
+### Automated Tests
+- Create unit tests for `MonthlySummary` validating monthly grouping, empty month states, and grand total calculations.
+
+### Manual Verification
+- Add items in different months, switch months using the selector, and verify categories totals match the sums of added items exactly.

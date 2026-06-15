@@ -1,0 +1,15 @@
+{
+  "monthlyAggregationData": [
+    { "id": "1", "amount": 50.00, "category": "Food", "date": "2026-06-12" },
+    { "id": "2", "amount": 120.50, "category": "Travel", "date": "2026-06-14" },
+    { "id": "3", "amount": 30.00, "category": "Food", "date": "2026-06-13" },
+    { "id": "4", "amount": 200.00, "category": "Utilities", "date": "2026-05-01" }
+  ],
+  "floatingPointExpenses": [
+    { "id": "1", "amount": 0.10, "category": "Food", "date": "2026-06-10" },
+    { "id": "2", "amount": 0.20, "category": "Food", "date": "2026-06-11" }
+  ],
+  "xssExpenses": [
+    { "id": "1", "amount": 15.00, "category": "<strong>Food</strong>", "date": "2026-06-14" }
+  ]
+}

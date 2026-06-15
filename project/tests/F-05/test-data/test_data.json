@@ -1,0 +1,14 @@
+{
+  "multiCategoryExpenses": [
+    { "id": "1", "amount": 50.00, "category": "Food", "date": "2026-06-12" },
+    { "id": "2", "amount": 150.00, "category": "Travel", "date": "2026-06-14" },
+    { "id": "3", "amount": 50.00, "category": "Food", "date": "2026-06-13" },
+    { "id": "4", "amount": 200.00, "category": "Utilities", "date": "2026-05-01" }
+  ],
+  "singleCategoryExpense": [
+    { "id": "1", "amount": 120.00, "category": "Food", "date": "2026-06-12" }
+  ],
+  "xssExpenses": [
+    { "id": "1", "amount": 10.00, "category": "<script>alert(1)</script>", "date": "2026-06-14" }
+  ]
+}

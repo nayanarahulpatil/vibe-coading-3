@@ -1,0 +1,38 @@
+{
+  "unsortedExpenses": [
+    {
+      "id": "e44d320d-74d1-4db8-b570-36a4f9a464c1",
+      "amount": 42.15,
+      "category": "Food",
+      "date": "2026-06-13"
+    },
+    {
+      "id": "7809623e-6705-4c07-ae7c-2b5d43e2e0fb",
+      "amount": 150.00,
+      "category": "Travel",
+      "date": "2026-06-14"
+    },
+    {
+      "id": "b1a113a5-10fa-4f51-b85f-8f8319f6a7d2",
+      "amount": 85.00,
+      "category": "Utilities",
+      "date": "2026-06-12"
+    }
+  ],
+  "singleExpense": [
+    {
+      "id": "e44d320d-74d1-4db8-b570-36a4f9a464c1",
+      "amount": 42.15,
+      "category": "Food",
+      "date": "2026-06-13"
+    }
+  ],
+  "xssExpense": [
+    {
+      "id": "xss-1234",
+      "amount": 25.00,
+      "category": "<img src=x onerror=alert(1)>",
+      "date": "2026-06-14"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Implementation Plan - Feature F-02: Add Expense Form
+
+Implement the `ExpenseForm` UI component and set up the React entry point and styles for ExpenseSnap.
+
+## User Review Required
+
+> [!IMPORTANT]
+> To render the form beautifully and allow interactive testing, we will create the React app shell (`main.tsx`, `App.tsx`, `index.css`, `index.html`) using Vanilla CSS variables for glassmorphism, dark mode, and animated gradients.
+
+## Open Questions
+
+None.
+
+## Proposed Changes
+
+### Component: Add Expense Form UI
+
+#### [NEW] [index.html](file:///d:/vibe%20code/vibe-coading-3/project/frontend/index.html)
+HTML entry point with Google Fonts (Outfit, Inter) and app root div.
+
+#### [NEW] [index.css](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/index.css)
+Sleek dark mode variables, glassmorphic classes, HSL layout gradients, and submit button micro-animations.
+
+#### [NEW] [main.tsx](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/main.tsx)
+React render node initialization.
+
+#### [NEW] [App.tsx](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/App.tsx)
+React shell layout presenting the `ExpenseForm` within a premium dashboard grid.
+
+#### [NEW] [ExpenseForm.tsx](file:///d:/vibe%20code/vibe-coading-3/project/frontend/src/features/expenses/components/ExpenseForm.tsx)
+Stateful controlled form rendering amount (number), category (dropdown), date (date picker), inline validations, and double-submit guards.
+
+---
+
+## Verification Plan
+
+### Automated Tests
+- Create unit tests for form validation states and reset triggers.
+
+### Manual Verification
+- Render the page to verify CSS alignment, inputs validation errors on empty submission, and successful localStorage updates.

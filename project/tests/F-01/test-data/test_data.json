@@ -1,0 +1,49 @@
+{
+  "validExpenses": [
+    {
+      "id": "7809623e-6705-4c07-ae7c-2b5d43e2e0fb",
+      "amount": 150.00,
+      "category": "Travel",
+      "date": "2026-06-14"
+    },
+    {
+      "id": "e44d320d-74d1-4db8-b570-36a4f9a464c1",
+      "amount": 42.15,
+      "category": "Food",
+      "date": "2026-06-13"
+    }
+  ],
+  "invalidExpenses": {
+    "zeroAmount": {
+      "id": "893cb668-3e4b-4b10-85f9-db7b3f9ff791",
+      "amount": 0,
+      "category": "Utilities",
+      "date": "2026-06-12"
+    },
+    "negativeAmount": {
+      "id": "c135d082-95f2-4bc4-9d58-b11c97a5fb18",
+      "amount": -50.25,
+      "category": "Entertainment",
+      "date": "2026-06-12"
+    },
+    "emptyCategory": {
+      "id": "52f75961-0f72-4632-9cb8-6f6ebef3e3d9",
+      "amount": 10.00,
+      "category": "",
+      "date": "2026-06-12"
+    },
+    "invalidDateFormat": {
+      "id": "936c64fe-b9c1-4b14-8772-747671167448",
+      "amount": 12.00,
+      "category": "Health",
+      "date": "2026/06/12"
+    },
+    "invalidDateValue": {
+      "id": "a98a0ebc-4fb2-4cf0-84a1-b847849e7552",
+      "amount": 15.00,
+      "category": "Other",
+      "date": "2026-13-45"
+    }
+  },
+  "malformedJson": "{ \"expenses\": [ { \"id\": \"1\", \"amount\": \"not-a-number\", \"category\": \"Food\" } ]"
+}
